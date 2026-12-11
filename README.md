@@ -3,6 +3,7 @@ This repository holds the assets for the intvar.protatlas.org system.
 
 the deployment structure in the server is:
 
+```
 backend/data/releases/
 ├── proteome.parquet          # Protein records and sequences
 ├── proteome.tsv              # Downloadable tabular equivalent
@@ -24,3 +25,4 @@ backend/data/releases/
     ├── P35269.bcif
     ├── A6NJR5.pdb
     └── A6NJR5.bcif
+```
